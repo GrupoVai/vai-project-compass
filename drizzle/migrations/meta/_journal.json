@@ -85,6 +85,13 @@
       "when": 1795772921728,
       "tag": "0018_cultura_comentario",
       "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1796127610282,
+      "tag": "0019_posvenda_aprovacao",
+      "breakpoints": true
     }
   ]
 }
