@@ -120,6 +120,13 @@
       "when": 1796142685906,
       "tag": "0023_diagnostico_formulario",
       "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "7",
+      "when": 1796143081490,
+      "tag": "0024_diagnostico_formulario",
+      "breakpoints": true
     }
   ]
 }
