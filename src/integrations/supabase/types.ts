@@ -18,6 +18,7 @@ export type Database = {
         Row: {
           email: string
         }
+        ComputedFields: never
         Insert: {
           email: string
         }
@@ -30,19 +31,20 @@ export type Database = {
         Row: {
           criado_em: string
           criado_por: string | null
-          dados: Json
+          dados: NonNullable<Json>
           id: number
         }
+        ComputedFields: never
         Insert: {
           criado_em?: string
           criado_por?: string | null
-          dados: Json
+          dados: NonNullable<Json>
           id: number
         }
         Update: {
           criado_em?: string
           criado_por?: string | null
-          dados?: Json
+          dados?: NonNullable<Json>
           id?: number
         }
         Relationships: []
@@ -64,6 +66,7 @@ export type Database = {
           verticais: string[]
           whatsapp: string | null
         }
+        ComputedFields: never
         Insert: {
           cargo?: string | null
           cliente?: string | null
@@ -104,15 +107,16 @@ export type Database = {
           atualizado_por: string | null
           cliente_id: number
           colecao: string
-          dados: Json
+          dados: NonNullable<Json>
           id: number
         }
+        ComputedFields: never
         Insert: {
           atualizado_em?: string
           atualizado_por?: string | null
           cliente_id: number
           colecao: string
-          dados: Json
+          dados: NonNullable<Json>
           id: number
         }
         Update: {
@@ -120,7 +124,7 @@ export type Database = {
           atualizado_por?: string | null
           cliente_id?: number
           colecao?: string
-          dados?: Json
+          dados?: NonNullable<Json>
           id?: number
         }
         Relationships: []
@@ -133,6 +137,7 @@ export type Database = {
           id: number
           nome: string
         }
+        ComputedFields: never
         Insert: {
           contato?: string | null
           criado_em?: string
@@ -153,21 +158,22 @@ export type Database = {
         Row: {
           criado_em: string
           criado_por: string | null
-          dados: Json
+          dados: NonNullable<Json>
           id: string
           resp: string
         }
+        ComputedFields: never
         Insert: {
           criado_em?: string
           criado_por?: string | null
-          dados?: Json
+          dados?: NonNullable<Json>
           id?: string
           resp: string
         }
         Update: {
           criado_em?: string
           criado_por?: string | null
-          dados?: Json
+          dados?: NonNullable<Json>
           id?: string
           resp?: string
         }
@@ -185,7 +191,7 @@ export type Database = {
         Row: {
           atualizado_em: string
           atualizado_por: string | null
-          dados: Json
+          dados: NonNullable<Json>
           icone: string | null
           id: string
           ordem: number
@@ -193,10 +199,11 @@ export type Database = {
           tipo: string
           titulo: string
         }
+        ComputedFields: never
         Insert: {
           atualizado_em?: string
           atualizado_por?: string | null
-          dados?: Json
+          dados?: NonNullable<Json>
           icone?: string | null
           id: string
           ordem?: number
@@ -207,7 +214,7 @@ export type Database = {
         Update: {
           atualizado_em?: string
           atualizado_por?: string | null
-          dados?: Json
+          dados?: NonNullable<Json>
           icone?: string | null
           id?: string
           ordem?: number
@@ -238,6 +245,7 @@ export type Database = {
           ticket_medio: number | null
           vendas: number | null
         }
+        ComputedFields: never
         Insert: {
           atualizado_em?: string
           atualizado_por?: string | null
@@ -276,19 +284,20 @@ export type Database = {
         Row: {
           criado_em: string
           criado_por: string | null
-          dados: Json
+          dados: NonNullable<Json>
           id: string
         }
+        ComputedFields: never
         Insert: {
           criado_em?: string
           criado_por?: string | null
-          dados: Json
+          dados: NonNullable<Json>
           id: string
         }
         Update: {
           criado_em?: string
           criado_por?: string | null
-          dados?: Json
+          dados?: NonNullable<Json>
           id?: string
         }
         Relationships: []
@@ -300,7 +309,7 @@ export type Database = {
           cliente: string
           criado_em: string
           criado_por: string | null
-          dados: Json
+          dados: NonNullable<Json>
           gestor: string | null
           id: string
           membros: string[]
@@ -308,13 +317,14 @@ export type Database = {
           versao: number
           vertical: string
         }
+        ComputedFields: never
         Insert: {
           atualizado_em?: string
           atualizado_por?: string | null
           cliente: string
           criado_em?: string
           criado_por?: string | null
-          dados?: Json
+          dados?: NonNullable<Json>
           gestor?: string | null
           id?: string
           membros?: string[]
@@ -328,7 +338,7 @@ export type Database = {
           cliente?: string
           criado_em?: string
           criado_por?: string | null
-          dados?: Json
+          dados?: NonNullable<Json>
           gestor?: string | null
           id?: string
           membros?: string[]
@@ -353,6 +363,7 @@ export type Database = {
           feito: boolean
           por: string | null
         }
+        ComputedFields: never
         Insert: {
           chave: string
           em?: string
@@ -373,15 +384,16 @@ export type Database = {
           cliente: string
           criado_em: string
           criado_por: string | null
-          dados: Json
+          dados: NonNullable<Json>
           id: string
         }
+        ComputedFields: never
         Insert: {
           atualizado_em?: string
           cliente: string
           criado_em?: string
           criado_por?: string | null
-          dados?: Json
+          dados?: NonNullable<Json>
           id?: string
         }
         Update: {
@@ -389,7 +401,7 @@ export type Database = {
           cliente?: string
           criado_em?: string
           criado_por?: string | null
-          dados?: Json
+          dados?: NonNullable<Json>
           id?: string
         }
         Relationships: []
@@ -399,10 +411,10 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      eh_admin: { Args: never; Returns: boolean }
-      eh_membro: { Args: never; Returns: boolean }
-      meu_nome: { Args: never; Returns: string }
-      meu_status: { Args: never; Returns: string }
+      eh_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
+      eh_membro: { Args: Record<PropertyKey, never>; Returns: boolean }
+      meu_nome: { Args: Record<PropertyKey, never>; Returns: string }
+      meu_status: { Args: Record<PropertyKey, never>; Returns: string }
       pode_ver_cliente: { Args: { cid: number }; Returns: boolean }
       portal_cliente: { Args: { tok: string }; Returns: Json }
       sou_responsavel_no_projeto: { Args: { pid: number }; Returns: boolean }
@@ -410,18 +422,21 @@ export type Database = {
         Args: { p_acao: string; p_ativ?: string; p_dados?: Json; p_id: string }
         Returns: Json
       }
-      v2_admin: { Args: never; Returns: boolean }
+      v2_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
       v2_arr: { Args: { j: Json }; Returns: Json }
-      v2_comercial: { Args: never; Returns: boolean }
+      v2_comercial: { Args: Record<PropertyKey, never>; Returns: boolean }
       v2_edita: { Args: { pg: string; pv: string }; Returns: boolean }
-      v2_eu_cliente: { Args: never; Returns: string }
-      v2_eu_nivel: { Args: never; Returns: string }
-      v2_eu_verticais: { Args: never; Returns: string[] }
-      v2_garantir_perfil: { Args: never; Returns: string }
+      v2_eu_cliente: { Args: Record<PropertyKey, never>; Returns: string }
+      v2_eu_nivel: { Args: Record<PropertyKey, never>; Returns: string }
+      v2_eu_verticais: { Args: Record<PropertyKey, never>; Returns: string[] }
+      v2_garantir_perfil: { Args: Record<PropertyKey, never>; Returns: string }
       v2_lidera_projeto: { Args: { pid: string }; Returns: boolean }
-      v2_portal: { Args: never; Returns: Json }
-      v2_sincronizar_cadastros: { Args: never; Returns: number }
-      v2_time: { Args: never; Returns: boolean }
+      v2_portal: { Args: Record<PropertyKey, never>; Returns: Json }
+      v2_sincronizar_cadastros: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
+      v2_time: { Args: Record<PropertyKey, never>; Returns: boolean }
     }
     Enums: {
       [_ in never]: never
