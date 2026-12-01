@@ -92,6 +92,13 @@
       "when": 1796127610282,
       "tag": "0019_posvenda_aprovacao",
       "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "7",
+      "when": 1796131003775,
+      "tag": "0020_posvenda_aprovacao",
+      "breakpoints": true
     }
   ]
 }
