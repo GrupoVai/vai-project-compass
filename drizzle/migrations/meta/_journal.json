@@ -106,6 +106,13 @@
       "when": 1796133973179,
       "tag": "0021_atividade_varios_responsaveis",
       "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1796134194630,
+      "tag": "0022_atividade_varios_responsaveis",
+      "breakpoints": true
     }
   ]
 }
