@@ -232,6 +232,36 @@ export type Database = {
           },
         ]
       }
+      v2_etapas_padrao: {
+        Row: {
+          criado_em: string
+          criado_por: string | null
+          dados: NonNullable<Json>
+          id: string
+        }
+        ComputedFields: never
+        Insert: {
+          criado_em?: string
+          criado_por?: string | null
+          dados?: NonNullable<Json>
+          id?: string
+        }
+        Update: {
+          criado_em?: string
+          criado_por?: string | null
+          dados?: NonNullable<Json>
+          id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "v2_etapas_padrao_criado_por_fkey"
+            columns: ["criado_por"]
+            isOneToOne: false
+            referencedRelation: "perfis"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       v2_indicadores: {
         Row: {
           atualizado_em: string
@@ -426,6 +456,7 @@ export type Database = {
       v2_arquivo_proj: { Args: { caminho: string }; Returns: boolean }
       v2_arr: { Args: { j: Json }; Returns: Json }
       v2_at_entrega: { Args: { aid: string; d: Json }; Returns: boolean }
+      v2_cliente_do_lider: { Args: { cli: string }; Returns: boolean }
       v2_comercial: { Args: Record<PropertyKey, never>; Returns: boolean }
       v2_edita: { Args: { pg: string; pv: string }; Returns: boolean }
       v2_eu_cliente: { Args: Record<PropertyKey, never>; Returns: string }

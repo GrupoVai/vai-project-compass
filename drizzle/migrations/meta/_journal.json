@@ -169,6 +169,13 @@
       "when": 1796313267595,
       "tag": "0030_etapas_padrao",
       "breakpoints": true
+    },
+    {
+      "idx": 31,
+      "version": "7",
+      "when": 1796318506487,
+      "tag": "0031_aplica_0028_0030",
+      "breakpoints": true
     }
   ]
 }
