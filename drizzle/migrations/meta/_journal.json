@@ -141,6 +141,13 @@
       "when": 1796155518341,
       "tag": "0026_status_tempo_entregavel",
       "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "7",
+      "when": 1796313087595,
+      "tag": "0027_aplica_0025_0026",
+      "breakpoints": true
     }
   ]
 }
