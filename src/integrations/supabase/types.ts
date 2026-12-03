@@ -423,7 +423,9 @@ export type Database = {
         Returns: Json
       }
       v2_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
+      v2_arquivo_proj: { Args: { caminho: string }; Returns: boolean }
       v2_arr: { Args: { j: Json }; Returns: Json }
+      v2_at_entrega: { Args: { aid: string; d: Json }; Returns: boolean }
       v2_comercial: { Args: Record<PropertyKey, never>; Returns: boolean }
       v2_edita: { Args: { pg: string; pv: string }; Returns: boolean }
       v2_eu_cliente: { Args: Record<PropertyKey, never>; Returns: string }
@@ -437,6 +439,7 @@ export type Database = {
         Returns: number
       }
       v2_time: { Args: Record<PropertyKey, never>; Returns: boolean }
+      v2_venda_lider: { Args: { d: Json }; Returns: boolean }
     }
     Enums: {
       [_ in never]: never
