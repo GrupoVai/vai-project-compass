@@ -134,6 +134,13 @@
       "when": 1796155458341,
       "tag": "0025_projeto_em_construcao",
       "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1796155518341,
+      "tag": "0026_status_tempo_entregavel",
+      "breakpoints": true
     }
   ]
 }
