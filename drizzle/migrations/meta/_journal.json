@@ -148,6 +148,13 @@
       "when": 1796313087595,
       "tag": "0027_aplica_0025_0026",
       "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "7",
+      "when": 1796313147595,
+      "tag": "0028_lider_ve_cliente_em_comum",
+      "breakpoints": true
     }
   ]
 }
