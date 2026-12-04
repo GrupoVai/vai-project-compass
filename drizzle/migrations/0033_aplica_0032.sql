@@ -1,0 +1,1 @@
+COMMENT ON FUNCTION public.v2_acao(uuid, text, text, jsonb) IS 'VAI Projetos 2.0: ações pontuais em atividades (inclui atividades avulsas).';
