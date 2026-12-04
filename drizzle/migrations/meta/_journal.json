@@ -197,6 +197,13 @@
       "when": 1796389928771,
       "tag": "0034_cancelar_atividade",
       "breakpoints": true
+    },
+    {
+      "idx": 35,
+      "version": "7",
+      "when": 1796414355743,
+      "tag": "0035_aplica_0034",
+      "breakpoints": true
     }
   ]
 }
