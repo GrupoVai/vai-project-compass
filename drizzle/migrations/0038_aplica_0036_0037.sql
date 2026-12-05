@@ -1,0 +1,1 @@
+COMMENT ON TABLE public.v2_modelos IS 'Modelos de projeto (inclui modelos dos líderes).';

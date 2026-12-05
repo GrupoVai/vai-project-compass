@@ -218,6 +218,13 @@
       "when": 1796414475743,
       "tag": "0037_modelos_dos_lideres",
       "breakpoints": true
+    },
+    {
+      "idx": 38,
+      "version": "7",
+      "when": 1796462980495,
+      "tag": "0038_aplica_0036_0037",
+      "breakpoints": true
     }
   ]
 }
