@@ -1,0 +1,1 @@
+COMMENT ON FUNCTION public.v2_portal() IS 'Portal do cliente (VAI Projetos 2.0)';
