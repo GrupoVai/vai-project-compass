@@ -239,6 +239,13 @@
       "when": 1796665710984,
       "tag": "0040_aplica_0039",
       "breakpoints": true
+    },
+    {
+      "idx": 41,
+      "version": "7",
+      "when": 1797160630285,
+      "tag": "0041_atividade_andamento_descricao_conversa",
+      "breakpoints": true
     }
   ]
 }
