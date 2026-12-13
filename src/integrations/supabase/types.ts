@@ -187,6 +187,59 @@ export type Database = {
           },
         ]
       }
+      v2_conversa: {
+        Row: {
+          ativ: string
+          autor: string
+          avulsa: string | null
+          criado_em: string
+          id: string
+          proj: string | null
+          texto: string
+        }
+        ComputedFields: never
+        Insert: {
+          ativ: string
+          autor?: string
+          avulsa?: string | null
+          criado_em?: string
+          id?: string
+          proj?: string | null
+          texto: string
+        }
+        Update: {
+          ativ?: string
+          autor?: string
+          avulsa?: string | null
+          criado_em?: string
+          id?: string
+          proj?: string | null
+          texto?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "v2_conversa_autor_fkey"
+            columns: ["autor"]
+            isOneToOne: false
+            referencedRelation: "perfis"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "v2_conversa_avulsa_fkey"
+            columns: ["avulsa"]
+            isOneToOne: false
+            referencedRelation: "v2_avulsas"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "v2_conversa_proj_fkey"
+            columns: ["proj"]
+            isOneToOne: false
+            referencedRelation: "v2_projetos"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       v2_cultura: {
         Row: {
           atualizado_em: string
@@ -453,6 +506,7 @@ export type Database = {
         Returns: Json
       }
       v2_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
+      v2_arquivo_av: { Args: { caminho: string }; Returns: boolean }
       v2_arquivo_proj: { Args: { caminho: string }; Returns: boolean }
       v2_arr: { Args: { j: Json }; Returns: Json }
       v2_at_entrega: { Args: { aid: string; d: Json }; Returns: boolean }
