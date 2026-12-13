@@ -253,6 +253,13 @@
       "when": 1797161340209,
       "tag": "0042_aplica_0041",
       "breakpoints": true
+    },
+    {
+      "idx": 43,
+      "version": "7",
+      "when": 1797161803124,
+      "tag": "0043_avisos_e_mencoes",
+      "breakpoints": true
     }
   ]
 }
