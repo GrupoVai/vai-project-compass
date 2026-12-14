@@ -154,6 +154,78 @@ export type Database = {
         }
         Relationships: []
       }
+      v2_avisos: {
+        Row: {
+          ativ: string | null
+          avulsa: string | null
+          criado_em: string
+          de: string | null
+          id: string
+          lido_em: string | null
+          para: string
+          proj: string | null
+          texto: string | null
+          tipo: string
+          titulo: string
+        }
+        ComputedFields: never
+        Insert: {
+          ativ?: string | null
+          avulsa?: string | null
+          criado_em?: string
+          de?: string | null
+          id?: string
+          lido_em?: string | null
+          para: string
+          proj?: string | null
+          texto?: string | null
+          tipo: string
+          titulo: string
+        }
+        Update: {
+          ativ?: string | null
+          avulsa?: string | null
+          criado_em?: string
+          de?: string | null
+          id?: string
+          lido_em?: string | null
+          para?: string
+          proj?: string | null
+          texto?: string | null
+          tipo?: string
+          titulo?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "v2_avisos_avulsa_fkey"
+            columns: ["avulsa"]
+            isOneToOne: false
+            referencedRelation: "v2_avulsas"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "v2_avisos_de_fkey"
+            columns: ["de"]
+            isOneToOne: false
+            referencedRelation: "perfis"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "v2_avisos_para_fkey"
+            columns: ["para"]
+            isOneToOne: false
+            referencedRelation: "perfis"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "v2_avisos_proj_fkey"
+            columns: ["proj"]
+            isOneToOne: false
+            referencedRelation: "v2_projetos"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       v2_avulsas: {
         Row: {
           criado_em: string
@@ -194,6 +266,7 @@ export type Database = {
           avulsa: string | null
           criado_em: string
           id: string
+          mencoes: string[]
           proj: string | null
           texto: string
         }
@@ -204,6 +277,7 @@ export type Database = {
           avulsa?: string | null
           criado_em?: string
           id?: string
+          mencoes?: string[]
           proj?: string | null
           texto: string
         }
@@ -213,6 +287,7 @@ export type Database = {
           avulsa?: string | null
           criado_em?: string
           id?: string
+          mencoes?: string[]
           proj?: string | null
           texto?: string
         }
@@ -512,6 +587,7 @@ export type Database = {
       v2_at_entrega: { Args: { aid: string; d: Json }; Returns: boolean }
       v2_cliente_do_lider: { Args: { cli: string }; Returns: boolean }
       v2_comercial: { Args: Record<PropertyKey, never>; Returns: boolean }
+      v2_do_time: { Args: { u: string }; Returns: boolean }
       v2_edita: { Args: { pg: string; pv: string }; Returns: boolean }
       v2_eu_cliente: { Args: Record<PropertyKey, never>; Returns: string }
       v2_eu_nivel: { Args: Record<PropertyKey, never>; Returns: string }
