@@ -267,6 +267,13 @@
       "when": 1797162411165,
       "tag": "0044_aplica_0043",
       "breakpoints": true
+    },
+    {
+      "idx": 45,
+      "version": "7",
+      "when": 1797365110294,
+      "tag": "0045_pedido_de_analise_indicadores",
+      "breakpoints": true
     }
   ]
 }
