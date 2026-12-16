@@ -1,0 +1,1 @@
+COMMENT ON TABLE public.v2_indicadores IS 'Indicadores mensais dos projetos (VAI Projetos 2.0).';
