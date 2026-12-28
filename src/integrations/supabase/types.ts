@@ -154,6 +154,28 @@ export type Database = {
         }
         Relationships: []
       }
+      v2_automacao: {
+        Row: {
+          chave: string
+          criado_em: string
+          id: string
+          trocado_em: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          chave: string
+          criado_em?: string
+          id: string
+          trocado_em?: string | null
+        }
+        Update: {
+          chave?: string
+          criado_em?: string
+          id?: string
+          trocado_em?: string | null
+        }
+        Relationships: []
+      }
       v2_avisos: {
         Row: {
           ativ: string | null
@@ -622,11 +644,18 @@ export type Database = {
         Args: { p_acao: string; p_ativ?: string; p_dados?: Json; p_id: string }
         Returns: Json
       }
+      v2_aceite_por: { Args: { p_id: string; p_pessoa: string }; Returns: Json }
       v2_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
       v2_arquivo_av: { Args: { caminho: string }; Returns: boolean }
       v2_arquivo_proj: { Args: { caminho: string }; Returns: boolean }
       v2_arr: { Args: { j: Json }; Returns: Json }
       v2_at_entrega: { Args: { aid: string; d: Json }; Returns: boolean }
+      v2_auto_chave: { Args: Record<PropertyKey, never>; Returns: string }
+      v2_auto_dados: { Args: { p_chave: string }; Returns: Json }
+      v2_auto_trocar_chave: {
+        Args: Record<PropertyKey, never>
+        Returns: string
+      }
       v2_cliente_do_lider: { Args: { cli: string }; Returns: boolean }
       v2_comercial: { Args: Record<PropertyKey, never>; Returns: boolean }
       v2_do_time: { Args: { u: string }; Returns: boolean }
