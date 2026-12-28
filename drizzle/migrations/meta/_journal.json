@@ -288,6 +288,13 @@
       "when": 1798023020565,
       "tag": "0047_automacao_resumo_lideres",
       "breakpoints": true
+    },
+    {
+      "idx": 48,
+      "version": "7",
+      "when": 1798485725938,
+      "tag": "0048_aceite_pelo_lider",
+      "breakpoints": true
     }
   ]
 }
