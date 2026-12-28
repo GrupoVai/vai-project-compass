@@ -395,11 +395,15 @@ export type Database = {
           atualizado_em: string
           atualizado_por: string | null
           faturamento: number | null
+          fonte: string | null
           id: string
+          investimento: number | null
+          leads: number | null
           mes: string
           meta: number | null
           obs: string | null
           projeto_id: string
+          recorrencia: number | null
           ticket_medio: number | null
           vendas: number | null
         }
@@ -408,11 +412,15 @@ export type Database = {
           atualizado_em?: string
           atualizado_por?: string | null
           faturamento?: number | null
+          fonte?: string | null
           id?: string
+          investimento?: number | null
+          leads?: number | null
           mes: string
           meta?: number | null
           obs?: string | null
           projeto_id: string
+          recorrencia?: number | null
           ticket_medio?: number | null
           vendas?: number | null
         }
@@ -420,11 +428,15 @@ export type Database = {
           atualizado_em?: string
           atualizado_por?: string | null
           faturamento?: number | null
+          fonte?: string | null
           id?: string
+          investimento?: number | null
+          leads?: number | null
           mes?: string
           meta?: number | null
           obs?: string | null
           projeto_id?: string
+          recorrencia?: number | null
           ticket_medio?: number | null
           vendas?: number | null
         }
@@ -459,6 +471,36 @@ export type Database = {
           id?: string
         }
         Relationships: []
+      }
+      v2_pa_links: {
+        Row: {
+          criado_em: string
+          criado_por: string | null
+          projeto_id: string
+          token: string
+        }
+        ComputedFields: never
+        Insert: {
+          criado_em?: string
+          criado_por?: string | null
+          projeto_id: string
+          token: string
+        }
+        Update: {
+          criado_em?: string
+          criado_por?: string | null
+          projeto_id?: string
+          token?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "v2_pa_links_projeto_id_fkey"
+            columns: ["projeto_id"]
+            isOneToOne: true
+            referencedRelation: "v2_projetos"
+            referencedColumns: ["id"]
+          },
+        ]
       }
       v2_projetos: {
         Row: {
@@ -594,6 +636,37 @@ export type Database = {
       v2_eu_verticais: { Args: Record<PropertyKey, never>; Returns: string[] }
       v2_garantir_perfil: { Args: Record<PropertyKey, never>; Returns: string }
       v2_lidera_projeto: { Args: { pid: string }; Returns: boolean }
+      v2_pa_abrir: { Args: { p_token: string }; Returns: Json }
+      v2_pa_gravar: {
+        Args: { p_enviar: boolean; p_id: string; p_pa: Json; p_por: string }
+        Returns: {
+          atualizado_em: string
+          atualizado_por: string | null
+          cliente: string
+          criado_em: string
+          criado_por: string | null
+          dados: NonNullable<Json>
+          gestor: string | null
+          id: string
+          membros: string[]
+          status: string
+          versao: number
+          vertical: string
+        }
+        SetofOptions: {
+          from: "*"
+          to: "v2_projetos"
+          isOneToOne: true
+          isSetofReturn: false
+        }
+      }
+      v2_pa_link: { Args: { p_id: string; p_novo?: boolean }; Returns: string }
+      v2_pa_pode: { Args: { pid: string }; Returns: boolean }
+      v2_pa_salvar: {
+        Args: { p_enviar?: boolean; p_pa: Json; p_token: string }
+        Returns: Json
+      }
+      v2_pa_time: { Args: { p_id: string; p_pa: Json }; Returns: Json }
       v2_portal: { Args: Record<PropertyKey, never>; Returns: Json }
       v2_sincronizar_cadastros: {
         Args: Record<PropertyKey, never>
